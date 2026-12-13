@@ -1,0 +1,10 @@
+pip~=24.3.1
+attrs~=24.3.0
+wheel~=0.42.0
+cryptography~=44.0.0
+pillow~=12.3.0
+Jinja2~=3.0.1
+filelock~=3.13.1
+setuptools~=65.5.1
+packaging~=23.2
+pyparsing~=3.1.1
