@@ -40,8 +40,8 @@ class Customer(User):
     def address(self): return self._address
     # endregion
 
-    def create_ticket(self):
-        ts.create_ticket(self.customer_id)
+    def create_ticket(self) -> Ticket:
+        return ts.create_ticket(self.customer_id)
 
     def show_tickets_history(self):
         ts.show_tickets_history(self.customer_id)
