@@ -9,6 +9,12 @@ class User(ABC):
         self._username = username
         self._email = email
 
+    @property
+    def username(self): return self._username
+
+    @property
+    def email(self): return self._email
+
     @abstractmethod
     def display_info(self) -> None:
         ...
@@ -21,20 +27,14 @@ class Customer(User):
 
     def display_info(self) -> None:
         print(f"Customer information:\n"
-              f"Customer ID: {super()._user_id}\n"
-              f"Username: {super()._username}\n"
-              f"Email: {super()._email}\n"
+              f"Customer ID: {self._user_id}\n"
+              f"Username: {self._username}\n"
+              f"Email: {self._email}\n"
               f"Address: {self._address}\n")
 
     # region customer property
     @property
     def customer_id(self): return self._user_id
-    # TODO: Fix the property for customer and agent and debug the rest of the errors.
-    @property
-    def username(self): return super()._username
-
-    @property
-    def email(self): return super()._email
 
     @property
     def address(self): return self._address
@@ -60,20 +60,14 @@ class Agent(User):
 
     def display_info(self) -> None:
         print(f"Agent information:\n"
-              f"Agent ID: {super()._user_id}\n"
-              f"Username: {super()._username}\n"
-              f"Email: {super()._email}\n"
+              f"Agent ID: {self._user_id}\n"
+              f"Username: {self._username}\n"
+              f"Email: {self._email}\n"
               f"Department: {self._dept}\n")
 
     # region Agent property
     @property
-    def agent_id(self): return super()._user_id
-
-    @property
-    def username(self): return super()._username
-
-    @property
-    def email(self): return super()._email
+    def agent_id(self): return self._user_id
 
     @property
     def dept(self): return self._dept

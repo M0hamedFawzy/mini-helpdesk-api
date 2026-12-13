@@ -7,8 +7,11 @@ if __name__ == "__main__":
     agent = Agent("a111", "agent_max", "agentmax@gmail.com", Department.NETWORKING)
     customer = Customer("c111", "angry_customer", "angrycust@gmail.com", "22 5th street, california USA")
 
-    customer.create_ticket()
-    customer.create_ticket()
-    customer.create_ticket()
+    agent.display_info()
+    customer.display_info()
 
-    ts.show_all_time_tickets()
+    # customer.create_ticket()
+    # customer.create_ticket()
+    # customer.create_ticket()
+
+    # ts.show_all_time_tickets()
