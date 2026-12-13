@@ -19,8 +19,6 @@ if __name__ == "__main__":
     agent.assign_ticket(tkt2)
     agent.assign_ticket(tkt3)
 
-    # ts.show_ticket_info(tkt1)
-
     agent.show_tickets_history()
     agent.show_active_tickets()
 
@@ -30,4 +28,6 @@ if __name__ == "__main__":
     customer1.show_tickets_history()
 
     customer1.delete_ticket(tkt1)
+
+    ts.show_all_time_tickets()
 
